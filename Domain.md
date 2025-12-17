@@ -11,8 +11,7 @@
 
 ## 1. 먼저 큰 덩어리부터 – Bounded Context 나누기
 
-일단 도메인을 너무 한 덩어리로 시작하면 바로 지옥이라,
-역할별로 이렇게 나눠보자:
+일단 도메인을 역할별로 이렇게 나누면 다음과 같다.
 
 1. **Questioning Context**
 
@@ -105,7 +104,7 @@ MVP 기준으로는 **1 + 2 + 5 + (조금의 4 + 6)** 정도만 제대로 잡으
 
 ### 2.3 Entity: `QuestionWatch` (와드)
 
-질문 하나에 수많은 사람이 와드를 박을 수 있으니,
+질문 하나에 수많은 사람이 watch를 설정할 수 있으므로,
 `QuestionCard`와 분리하는 게 낫다 (읽기/쓰기 부하 측면에서도).
 
 * `id: QuestionWatchId`
@@ -140,8 +139,7 @@ QuestionCard에서 `Set<TagId>`로 참조.
 
 ## 3. Answering Context – 답변 & 평가
 
-질문과 답변은 지금 단계에서는 같은 컨텍스트에 둬도 되는데,
-개념상 분리해서 보는 게 깔끔하니까 따로 쓸게.
+질문과 답변은 지금 단계에서는 같은 컨텍스트에 둬도 되는데, 개념상 분리해서 보는 게 깔끔하므로 따로 작성한다.
 
 ### 3.1 Aggregate: `Answer`
 
@@ -255,8 +253,6 @@ MVP에선 “완전한 QunoBot” 말고,
 
 ## 7. Knowledge Context – 이후 확장용(지금 구조만 잡아두기)
 
-MVP에서 구현은 안 해도, 도메인 관점에서 자리만 잡아두자.
-
 ### 7.1 Aggregate: `QuestionCluster`
 
 * `id: ClusterId`
@@ -330,10 +326,6 @@ data class Tag(
     val description: String?,
 )
 ```
-
-이 정도면 **MVP 도메인 코드 뼈대**는 바로 짤 수 있을 거고,
-추가로 QPR 리뷰, Super Answer, 클러스터, 조직 기반 Direct Ask 등은
-여기에 자연스럽게 확장되는 구조야.
 
 ---
 

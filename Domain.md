@@ -5,7 +5,7 @@
 > * 핵심 철학: “질문카드는 살아있어야 한다(버전업/뭉치기/움직임)”
 > * MVP 우선: 질문·리비전·답변·태그·와드 + 나중에 확장 가능한 구조
 
-<img width="1536" height="1024" alt="quno-domain-diagram" src="https://github.com/user-attachments/assets/a0e57db4-a597-4108-9f8c-87987d517077" />
+<img width="1200" height="800" alt="quno-domain-diagram" src="https://github.com/user-attachments/assets/a0e57db4-a597-4108-9f8c-87987d517077" />
 
 ---
 
